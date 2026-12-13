@@ -1,4 +1,4 @@
-window.PAPER_DATA_UPDATED_AT = "2026-12-12";
+window.PAPER_DATA_UPDATED_AT = "2026-12-13";
 window.PAPER_ITEMS = [
   {
     "id": "2612.17347",
